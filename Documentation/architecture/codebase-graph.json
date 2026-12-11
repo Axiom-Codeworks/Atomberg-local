@@ -368,12 +368,6 @@
       "src": "doc:AGENTS.md"
     },
     {
-      "dst": "symbol:AGENTS.md#Build / package / test",
-      "evidence": "AGENTS.md:1",
-      "rel": "defines",
-      "src": "doc:AGENTS.md"
-    },
-    {
       "dst": "symbol:AGENTS.md#Graph",
       "evidence": "AGENTS.md:1",
       "rel": "defines",
@@ -386,7 +380,25 @@
       "src": "doc:AGENTS.md"
     },
     {
-      "dst": "symbol:AGENTS.md#Safety",
+      "dst": "symbol:AGENTS.md#Protected paths",
+      "evidence": "AGENTS.md:1",
+      "rel": "defines",
+      "src": "doc:AGENTS.md"
+    },
+    {
+      "dst": "symbol:AGENTS.md#Release",
+      "evidence": "AGENTS.md:1",
+      "rel": "defines",
+      "src": "doc:AGENTS.md"
+    },
+    {
+      "dst": "symbol:AGENTS.md#Rules",
+      "evidence": "AGENTS.md:1",
+      "rel": "defines",
+      "src": "doc:AGENTS.md"
+    },
+    {
+      "dst": "symbol:AGENTS.md#Test",
       "evidence": "AGENTS.md:1",
       "rel": "defines",
       "src": "doc:AGENTS.md"
@@ -690,6 +702,24 @@
       "evidence": "atomberg_send_command.py:1",
       "rel": "defines",
       "src": "script:atomberg_send_command.py"
+    },
+    {
+      "dst": "symbol:ci/affected.sh#add_all",
+      "evidence": "ci/affected.sh:1",
+      "rel": "defines",
+      "src": "script:ci/affected.sh"
+    },
+    {
+      "dst": "symbol:ci/affected.sh#add_cmd",
+      "evidence": "ci/affected.sh:1",
+      "rel": "defines",
+      "src": "script:ci/affected.sh"
+    },
+    {
+      "dst": "symbol:ci/affected.sh#matches_any",
+      "evidence": "ci/affected.sh:1",
+      "rel": "defines",
+      "src": "script:ci/affected.sh"
     },
     {
       "dst": "symbol:generator/diagnostics.py#diff_graphs",
@@ -1394,6 +1424,114 @@
       "src": "script:generator/project_graph.py"
     },
     {
+      "dst": "symbol:tests/test_smoke.py#TestSmoke",
+      "evidence": "tests/test_smoke.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_smoke.py"
+    },
+    {
+      "dst": "symbol:tests/test_smoke.py#TestSmoke.test_every_script_compiles",
+      "evidence": "tests/test_smoke.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_smoke.py"
+    },
+    {
+      "dst": "symbol:tests/test_smoke.py#TestSmoke.test_every_script_help_exits_zero",
+      "evidence": "tests/test_smoke.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_smoke.py"
+    },
+    {
+      "dst": "symbol:tests/test_smoke.py#TestSmoke.test_every_script_imports_without_network",
+      "evidence": "tests/test_smoke.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_smoke.py"
+    },
+    {
+      "dst": "symbol:tests/test_smoke.py#TestSmoke.test_expected_atomberg_scripts_present",
+      "evidence": "tests/test_smoke.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_smoke.py"
+    },
+    {
+      "dst": "symbol:tests/test_smoke.py#_blocked",
+      "evidence": "tests/test_smoke.py:1",
+      "rel": "defines",
+      "src": "script:tests/test_smoke.py"
+    },
+    {
+      "dst": "script:ci/affected.sh",
+      "evidence": ".github/workflows/ci.yml:20",
+      "rel": "runs",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "script:ci/affected.sh",
+      "evidence": ".github/workflows/ci.yml:22",
+      "rel": "runs",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#jobs",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#jobs.ci",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#jobs.ci.runs-on",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#jobs.ci.steps",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#name",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#on",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#on.pull_request",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#on.workflow_dispatch",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#permissions",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
+      "dst": "symbol:.github/workflows/ci.yml#permissions.contents",
+      "evidence": ".github/workflows/ci.yml:1",
+      "rel": "defines",
+      "src": "workflow:.github/workflows/ci.yml"
+    },
+    {
       "dst": "script:.github/tests/test-graph-freshness.sh",
       "evidence": ".github/workflows/graph-freshness.yml:147",
       "rel": "runs",
@@ -1533,6 +1671,11 @@
       "evidence": ".github/workflows/graph-freshness.yml:11",
       "id": "secret-name:.github/workflows/graph-freshness.yml:secret",
       "item": ".github/workflows/graph-freshness.yml mentions secret-shaped name 'secret' (value not recorded)"
+    },
+    {
+      "evidence": "AGENTS.md:25",
+      "id": "secret-name:AGENTS.md:secret",
+      "item": "AGENTS.md mentions secret-shaped name 'secret' (value not recorded)"
     },
     {
       "evidence": "Documentation/architecture/codebase-graph.json:1540",
@@ -1695,7 +1838,7 @@
       "item": "graph.config.json mentions secret-shaped name 'secrets_policy' (value not recorded)"
     }
   ],
-  "generated_at": "2026-11-28T01:47:26Z",
+  "generated_at": "2026-12-11T14:59:38Z",
   "nodes": [
     {
       "attrs": {
@@ -1728,6 +1871,17 @@
       },
       "id": "config:Documentation/architecture/codebase-graph.json",
       "source": "Documentation/architecture/codebase-graph.json",
+      "type": "config"
+    },
+    {
+      "attrs": {
+        "lang": "map",
+        "lines": 13,
+        "path": "ci/tests.map",
+        "purpose": ""
+      },
+      "id": "config:ci/tests.map",
+      "source": "ci/tests.map",
       "type": "config"
     },
     {
@@ -1766,7 +1920,7 @@
     {
       "attrs": {
         "lang": "markdown",
-        "lines": 38,
+        "lines": 33,
         "path": "AGENTS.md",
         "purpose": "AGENTS.md \u2014 atomberg-local"
       },
@@ -1842,6 +1996,17 @@
     },
     {
       "attrs": {
+        "lang": "bash",
+        "lines": 194,
+        "path": "ci/affected.sh",
+        "purpose": "ci/affected.sh - run the tests selected by ci/tests.map for a range."
+      },
+      "id": "script:ci/affected.sh",
+      "source": "ci/affected.sh",
+      "type": "script"
+    },
+    {
+      "attrs": {
         "lang": "python",
         "lines": 74,
         "path": "generator/diagnostics.py",
@@ -1893,6 +2058,17 @@
       },
       "id": "script:generator/project_graph.py",
       "source": "generator/project_graph.py",
+      "type": "script"
+    },
+    {
+      "attrs": {
+        "lang": "python",
+        "lines": 93,
+        "path": "tests/test_smoke.py",
+        "purpose": "Smoke tests: every script compiles, imports offline, and --help exits 0."
+      },
+      "id": "script:tests/test_smoke.py",
+      "source": "tests/test_smoke.py",
       "type": "script"
     },
     {
@@ -2271,6 +2447,106 @@
         "parent": "",
         "signature": "jobs = ..."
       },
+      "id": "symbol:.github/workflows/ci.yml#jobs",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "jobs",
+        "signature": "jobs.ci = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#jobs.ci",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "jobs.ci",
+        "signature": "jobs.ci.runs-on = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#jobs.ci.runs-on",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "jobs.ci",
+        "signature": "jobs.ci.steps = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#jobs.ci.steps",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "",
+        "signature": "name = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#name",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "",
+        "signature": "on = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#on",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "on",
+        "signature": "on.pull_request = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#on.pull_request",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "on",
+        "signature": "on.workflow_dispatch = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#on.workflow_dispatch",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "",
+        "signature": "permissions = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#permissions",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "permissions",
+        "signature": "permissions.contents = ..."
+      },
+      "id": "symbol:.github/workflows/ci.yml#permissions.contents",
+      "source": ".github/workflows/ci.yml",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "config-key",
+        "parent": "",
+        "signature": "jobs = ..."
+      },
       "id": "symbol:.github/workflows/graph-freshness.yml#jobs",
       "source": ".github/workflows/graph-freshness.yml",
       "type": "symbol"
@@ -2419,16 +2695,6 @@
       "attrs": {
         "kind": "section",
         "parent": "AGENTS.md \u2014 atomberg-local",
-        "signature": "## Build / package / test"
-      },
-      "id": "symbol:AGENTS.md#Build / package / test",
-      "source": "AGENTS.md",
-      "type": "symbol"
-    },
-    {
-      "attrs": {
-        "kind": "section",
-        "parent": "AGENTS.md \u2014 atomberg-local",
         "signature": "## Graph"
       },
       "id": "symbol:AGENTS.md#Graph",
@@ -2449,9 +2715,39 @@
       "attrs": {
         "kind": "section",
         "parent": "AGENTS.md \u2014 atomberg-local",
-        "signature": "## Safety"
+        "signature": "## Protected paths"
       },
-      "id": "symbol:AGENTS.md#Safety",
+      "id": "symbol:AGENTS.md#Protected paths",
+      "source": "AGENTS.md",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "section",
+        "parent": "AGENTS.md \u2014 atomberg-local",
+        "signature": "## Release"
+      },
+      "id": "symbol:AGENTS.md#Release",
+      "source": "AGENTS.md",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "section",
+        "parent": "AGENTS.md \u2014 atomberg-local",
+        "signature": "## Rules"
+      },
+      "id": "symbol:AGENTS.md#Rules",
+      "source": "AGENTS.md",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "section",
+        "parent": "AGENTS.md \u2014 atomberg-local",
+        "signature": "## Test"
+      },
+      "id": "symbol:AGENTS.md#Test",
       "source": "AGENTS.md",
       "type": "symbol"
     },
@@ -2823,6 +3119,36 @@
       },
       "id": "symbol:atomberg_send_command.py#main",
       "source": "atomberg_send_command.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "bash-fn",
+        "parent": "",
+        "signature": "add_all() {"
+      },
+      "id": "symbol:ci/affected.sh#add_all",
+      "source": "ci/affected.sh",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "bash-fn",
+        "parent": "",
+        "signature": "add_cmd() {"
+      },
+      "id": "symbol:ci/affected.sh#add_cmd",
+      "source": "ci/affected.sh",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "bash-fn",
+        "parent": "",
+        "signature": "matches_any() {"
+      },
+      "id": "symbol:ci/affected.sh#matches_any",
+      "source": "ci/affected.sh",
       "type": "symbol"
     },
     {
@@ -4267,6 +4593,77 @@
     },
     {
       "attrs": {
+        "kind": "class",
+        "parent": "",
+        "signature": "class TestSmoke(unittest.TestCase):"
+      },
+      "id": "symbol:tests/test_smoke.py#TestSmoke",
+      "source": "tests/test_smoke.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "method",
+        "parent": "TestSmoke",
+        "signature": "def test_every_script_compiles(self):"
+      },
+      "id": "symbol:tests/test_smoke.py#TestSmoke.test_every_script_compiles",
+      "source": "tests/test_smoke.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "method",
+        "parent": "TestSmoke",
+        "signature": "def test_every_script_help_exits_zero(self):"
+      },
+      "id": "symbol:tests/test_smoke.py#TestSmoke.test_every_script_help_exits_zero",
+      "source": "tests/test_smoke.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "method",
+        "parent": "TestSmoke",
+        "signature": "def test_every_script_imports_without_network(self):"
+      },
+      "id": "symbol:tests/test_smoke.py#TestSmoke.test_every_script_imports_without_network",
+      "source": "tests/test_smoke.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "method",
+        "parent": "TestSmoke",
+        "signature": "def test_expected_atomberg_scripts_present(self):"
+      },
+      "id": "symbol:tests/test_smoke.py#TestSmoke.test_expected_atomberg_scripts_present",
+      "source": "tests/test_smoke.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "kind": "function",
+        "parent": "",
+        "signature": "def _blocked(*args, **kwargs):"
+      },
+      "id": "symbol:tests/test_smoke.py#_blocked",
+      "source": "tests/test_smoke.py",
+      "type": "symbol"
+    },
+    {
+      "attrs": {
+        "lang": "yaml",
+        "lines": 24,
+        "path": ".github/workflows/ci.yml",
+        "purpose": ""
+      },
+      "id": "workflow:.github/workflows/ci.yml",
+      "source": ".github/workflows/ci.yml",
+      "type": "workflow"
+    },
+    {
+      "attrs": {
         "lang": "yaml",
         "lines": 148,
         "path": ".github/workflows/graph-freshness.yml",
@@ -4277,7 +4674,7 @@
       "type": "workflow"
     }
   ],
-  "source_commit": "bfa27c59f502d247fbfcd37b793cef1216056d7d",
+  "source_commit": "f33810defcf3b80fc86901aa597df3512c615383",
   "sources": [
     {
       "path": ".cache-docs/openapi.yaml",
@@ -4292,16 +4689,20 @@
       "sha256": "b5a0393fa8b10e87da22a524d44ebd3448041ce863acd414eb80afed22fbe0b6"
     },
     {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "a18ef0f3cd18cf4df6dc1b5ebbda3b049fbb3f105a3c7b125bd7953bb175420f"
+    },
+    {
       "path": ".github/workflows/graph-freshness.yml",
       "sha256": "fa1347e61bd5d690066003788ab7f2db21a3a418f2bd1c2138517e172f868e98"
     },
     {
       "path": "AGENTS.md",
-      "sha256": "14ed6e7d1b9187d9044c63e22d595006c8cba7e3de10bb0c484d128931c81e20"
+      "sha256": "2acbfbe887bada4677d3a6d36b67c38b0aa3a58d5fda432c19e6f17e31d4ed99"
     },
     {
       "path": "Documentation/architecture/codebase-graph.json",
-      "sha256": "9fbe74b744ad0c63daae2d23e2da33e8824ba882dd274fcbdc02947832dff225"
+      "sha256": "2d1438af66b168ceb24c906ff1e39d0bf83887e69d6efe17cbc415c57d8693ab"
     },
     {
       "path": "README.md",
@@ -4322,6 +4723,14 @@
     {
       "path": "atomberg_send_command.py",
       "sha256": "017443df505238a6db5e249cbcc839cea28ff893292e5f302963631b8b54647e"
+    },
+    {
+      "path": "ci/affected.sh",
+      "sha256": "dc64365fc0f9c1f4dec9dcd2bfa4d0da21c70186e2df8a1a35590963ae299903"
+    },
+    {
+      "path": "ci/tests.map",
+      "sha256": "447081c8e26417f7c70d141ef09f4f690aa085ff9a4b29e8b729507212e373e0"
     },
     {
       "path": "generator/diagnostics.py",
@@ -4354,6 +4763,10 @@
     {
       "path": "manifest.schema.json",
       "sha256": "e69de2b51144793bfeb7a4a07db3a7609103b35ac22121f15767642bf2a70c5e"
+    },
+    {
+      "path": "tests/test_smoke.py",
+      "sha256": "f7d3c58e673fe4bd19fc6eaf227ed80d96be902fad3e32aefd8cd2a80b02b057"
     }
   ]
 }

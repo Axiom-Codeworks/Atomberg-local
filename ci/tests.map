@@ -1,0 +1,12 @@
+\.md	skip
+^\.github/	skip
+^ci/	skip
+^Documentation/architecture/codebase-graph\.json$	skip
+^atomberg_[^/]*\.py$	python3 -B -m unittest discover -s tests
+^generator/[^/]*\.py$	python3 -B -m unittest discover -s tests
+^tests/[^/]*\.py$	python3 -B -m unittest discover -s tests
+^\.cache-docs/.*	python3 -B -m unittest discover -s tests
+^\.githooks/.*	python3 -B -m unittest discover -s tests
+^graph\.config\.json$	python3 -B -m unittest discover -s tests
+^manifest\.schema\.json$	python3 -B -m unittest discover -s tests
+^graph-template-VERSION$	python3 -B -m unittest discover -s tests
